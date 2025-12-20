@@ -1,0 +1,1 @@
+THIS IS A SOCIAL PLATFORM BUILT FOR TRAVELERS BY TRAVELERS IN HERE YOU CAN ask questions andd get real time experiences by people who hae visited the place and everyone can share their real time experience
